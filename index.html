@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rufflets St Andrews | Search Visibility & AEO Audit</title>
+<meta name="description" content="An independent search and AI-answer visibility audit of Rufflets St Andrews, prepared by AG Consulting.">
+<style>
+  :root{
+    --ink:#1a1a1a; --muted:#5c5c5c; --line:#e5e1d8; --paper:#fbfaf7;
+    --gold:#9a7b3f; --gold-soft:#c8a85e; --green:#2f4a3c; --bg-band:#f3efe6;
+    --flag:#b03a2e; --flag-bg:#fbeeec; --good:#2f6f4f;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--paper);line-height:1.65;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  h1,h2,h3,.brand,.eyebrow,.label,.btn,nav,.kicker{font-family:'Helvetica Neue',Arial,sans-serif}
+
+  /* Header */
+  header{background:var(--green);color:#f4f1e8;padding:18px 0;border-bottom:3px solid var(--gold-soft)}
+  header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+  .brand{font-weight:700;letter-spacing:.5px;font-size:18px}
+  .brand span{color:var(--gold-soft)}
+  .brand small{display:block;font-size:11px;font-weight:400;letter-spacing:2px;color:#c9d3ca;text-transform:uppercase;margin-top:2px}
+  .hdr-tag{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#c9d3ca}
+
+  /* Hero */
+  .hero{background:linear-gradient(160deg,#2f4a3c 0%,#1f3328 100%);color:#f4f1e8;padding:64px 0 56px;text-align:center}
+  .eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--gold-soft);margin-bottom:18px}
+  .hero h1{font-size:38px;line-height:1.2;font-weight:400;max-width:680px;margin:0 auto 18px}
+  .hero p.sub{font-size:18px;color:#d8e0d6;max-width:600px;margin:0 auto;font-style:italic}
+  .hero .meta{margin-top:28px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;letter-spacing:1px;color:#aebbb0;text-transform:uppercase}
+
+  /* Bombshell band */
+  .bombshell{background:var(--bg-band);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:48px 0}
+  .kicker{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--flag);font-weight:700;margin-bottom:14px}
+  .bombshell h2{font-size:27px;font-weight:400;line-height:1.35;margin-bottom:18px}
+  .bombshell p{font-size:17px;color:var(--ink);margin-bottom:14px}
+  .bombshell .read{font-size:14px;color:var(--muted);font-style:italic}
+
+  /* Section */
+  section{padding:46px 0}
+  .sec-head{border-bottom:2px solid var(--gold-soft);padding-bottom:10px;margin-bottom:30px}
+  .sec-head .label{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700}
+  .sec-head h2{font-size:28px;font-weight:400;margin-top:4px}
+
+  /* SERP evidence grid */
+  .serp{display:grid;gap:16px}
+  .serp-row{border:1px solid var(--line);border-left:4px solid var(--flag);background:#fff;padding:18px 20px;border-radius:4px}
+  .serp-row.win{border-left-color:var(--good)}
+  .serp-q{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;letter-spacing:.5px;color:var(--muted);margin-bottom:6px}
+  .serp-q b{color:var(--ink);font-size:15px;letter-spacing:0}
+  .serp-result{font-size:15px;color:var(--ink)}
+  .serp-result .flag-txt{color:var(--flag);font-weight:700}
+  .serp-result .good-txt{color:var(--good);font-weight:700}
+
+  /* Findings */
+  .finding{border:1px solid var(--line);background:#fff;border-radius:6px;padding:0;margin-bottom:26px;overflow:hidden}
+  .finding-head{background:#fff;padding:20px 24px 14px;border-bottom:1px solid var(--line)}
+  .finding-num{font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:700;text-transform:uppercase}
+  .finding-head h3{font-size:21px;font-weight:400;margin-top:6px}
+  .finding-body{padding:18px 24px 22px}
+  .finding-body .blk{margin-bottom:14px}
+  .finding-body .blk:last-child{margin-bottom:0}
+  .finding-body .blk .label{display:block;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;margin-bottom:4px}
+  .blk.what .label{color:var(--muted)}
+  .blk.cost .label{color:var(--flag)}
+  .blk.fix .label{color:var(--good)}
+  .finding-body p{font-size:16px}
+
+  /* Roadmap */
+  .roadmap{background:var(--green);color:#f4f1e8;padding:50px 0}
+  .roadmap .sec-head{border-bottom-color:var(--gold-soft)}
+  .roadmap .sec-head .label{color:var(--gold-soft)}
+  .roadmap .sec-head h2{color:#f4f1e8}
+  .step{display:flex;gap:18px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.15)}
+  .step:last-child{border-bottom:none}
+  .step .n{flex:0 0 44px;height:44px;border-radius:50%;background:var(--gold-soft);color:#1f3328;display:flex;align-items:center;justify-content:center;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:18px}
+  .step .body h4{font-family:'Helvetica Neue',Arial,sans-serif;font-size:17px;margin-bottom:4px}
+  .step .body p{font-size:15px;color:#d8e0d6}
+  .step .body .when{font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--gold-soft);font-family:'Helvetica Neue',Arial,sans-serif;margin-top:4px;display:block}
+
+  /* CTA */
+  .cta{padding:60px 0;text-align:center}
+  .cta h2{font-size:30px;font-weight:400;margin-bottom:14px}
+  .cta p{font-size:17px;color:var(--muted);max-width:560px;margin:0 auto 28px}
+  .btn{display:inline-block;background:var(--gold);color:#fff;text-decoration:none;font-weight:700;font-size:15px;letter-spacing:1px;text-transform:uppercase;padding:16px 38px;border-radius:3px;transition:background .2s}
+  .btn:hover{background:#876a33}
+  .cta .demo-note{margin-top:16px;font-size:13px;color:var(--muted);font-style:italic}
+
+  footer{background:#1f3328;color:#aebbb0;padding:30px 0;text-align:center;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;letter-spacing:.5px}
+  footer .brand-f{color:#f4f1e8;font-weight:700;letter-spacing:1px;margin-bottom:6px;font-size:14px}
+  footer a{color:var(--gold-soft);text-decoration:none}
+  footer .disclaimer{margin-top:14px;font-size:11px;color:#7e8c81;max-width:640px;margin-left:auto;margin-right:auto;line-height:1.5}
+
+  @media (max-width:600px){
+    .hero h1{font-size:28px}
+    .bombshell h2{font-size:22px}
+    .sec-head h2{font-size:23px}
+    .hero{padding:48px 0 40px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">AG<span>.</span> Consulting<small>Search &amp; AI Visibility</small></div>
+    <div class="hdr-tag">Prepared for Rufflets St Andrews</div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Independent Visibility Audit</div>
+    <h1>A 74-year St Andrews institution that the search engines have started to forget.</h1>
+    <p class="sub">Rufflets owns the gardens, the heritage and the reviews. It does not yet own the searches that fill the rooms.</p>
+    <div class="meta">Strathkinness Low Road &middot; St Andrews &middot; Family-run since 1952</div>
+  </div>
+</div>
+
+<div class="bombshell">
+  <div class="wrap">
+    <div class="kicker">The headline finding</div>
+    <h2>Rufflets ranks for "country house hotel Fife" but is invisible on the searches guests actually type.</h2>
+    <p>When someone plans a trip they search <b>"best hotel St Andrews"</b>, <b>"luxury hotel St Andrews"</b> or <b>"wedding venue Fife"</b>. On every one of those high-intent queries, the first page belongs to chain operators (Old Course Hotel, Fairmont, Rusacks, Hotel du Vin) and to booking aggregators (Expedia, Tripadvisor, Hotels.com, Booking.com). A 1924 mansion in 10 acres of award-winning gardens, family-run for 74 years, with a 6,000-strong following, does not appear.</p>
+    <p>The cause is not the property. It is that 74 years of genuine authority, the heritage, the gardens, the AA recognition, the reviews, has never been translated into the structured, machine-readable signals that Google and AI answer engines need to cite a hotel. The competitors winning these searches are not better hotels. They are better <em>described</em> hotels.</p>
+    <p class="read">Every claim below was checked against live search results and the live rufflets.co.uk site on the date of this audit. Nothing here is assumed.</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="label">The evidence</div>
+      <h2>What the searches return today</h2>
+    </div>
+    <div class="serp">
+
+      <div class="serp-row">
+        <div class="serp-q"><b>"best hotel St Andrews" / "luxury hotel St Andrews"</b></div>
+        <div class="serp-result">Page one is held by <span class="flag-txt">Fairmont, Old Course Hotel, Rusacks, Hotel du Vin</span> plus Expedia, Tripadvisor, Hotels.com and Mr &amp; Mrs Smith. Rufflets does not appear on the first page on its own domain.</div>
+      </div>
+
+      <div class="serp-row">
+        <div class="serp-q"><b>"wedding venue Fife Scotland"</b></div>
+        <div class="serp-result">The top results are Walled Garden Fife, Myres Castle, Balbirnie House, Kinkell Byre and several "best venues in Fife" listicles. <span class="flag-txt">Rufflets is absent from the leading results</span> despite running a full weddings and celebrations operation.</div>
+      </div>
+
+      <div class="serp-row win">
+        <div class="serp-q"><b>"country house hotel Fife"</b></div>
+        <div class="serp-result"><span class="good-txt">Rufflets does surface here</span> and is described as "one of the highest quality country house hotels in Scotland." But it shows up largely <em>through</em> third-party directories (welcometofife.com, drumgolf.com) rather than ranking strongly on its own pages, alongside Balbirnie and Old Course.</div>
+      </div>
+
+      <div class="serp-row">
+        <div class="serp-q"><b>"Rufflets St Andrews" (the brand's own name)</b></div>
+        <div class="serp-result">Even on its own name, the first page is dominated by <span class="flag-txt">Tripadvisor, Expedia, Hotels.com, Booking.com, Good Hotel Guide and The Hotel Guru</span>. These aggregators capture the booking intent, charge commission on it, and stand between the hotel and a guest who was already searching for it directly.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg-band);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="label">Detailed findings</div>
+      <h2>Four things costing Rufflets direct bookings</h2>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">Finding 01</div>
+        <h3>No structured data on the site, so AI answers cannot cite you</h3>
+      </div>
+      <div class="finding-body">
+        <div class="blk what"><span class="label">What it is</span><p>The homepage, the About page and other key pages carry no JSON-LD schema markup. There is no <em>Hotel</em> or <em>LodgingBusiness</em> definition, no structured address, no star rating, no founding date, no awards field that a machine can read. To Google and to AI answer engines, Rufflets is unlabelled prose.</p></div>
+        <div class="blk cost"><span class="label">Why it costs you</span><p>AI assistants and Google's answer boxes increasingly recommend hotels by reading structured data. With none present, an engine asked "where should I stay near St Andrews?" has nothing citable from rufflets.co.uk and defaults to the aggregators and chains that have it. You are excluded from the answer before the comparison even begins.</p></div>
+        <div class="blk fix"><span class="label">The fix</span><p>Add a complete LodgingBusiness schema to the homepage and a dedicated schema block to each room, dining and wedding page: address, geo, star rating, founding year of 1924, amenities, and the AA recognition. This is invisible to guests and decisive to machines.</p></div>
+      </div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">Finding 02</div>
+        <h3>74 years of heritage sits in a few sentences, not in citable content</h3>
+      </div>
+      <div class="finding-body">
+        <div class="blk what"><span class="label">What it is</span><p>The strongest commercial asset, family ownership since 1952, the 1924 mansion, "one of Scotland's first" country house hotels, is compressed into a couple of lines on the About page. The detail an answer engine would quote, names, dates, the garden's awards, the Russell-family continuity, is thin or absent in machine-readable form.</p></div>
+        <div class="blk cost"><span class="label">Why it costs you</span><p>Heritage is exactly the angle no chain can copy, and exactly what differentiates a search for "St Andrews hotel with character" from a generic resort. Underwritten, it cannot rank for it and cannot be cited for it. The moat is real but undocumented.</p></div>
+        <div class="blk fix"><span class="label">The fix</span><p>Build a proper heritage and gardens content hub: a dated history, the gardens story, the award record, structured as readable pages with matching schema. This converts 74 years of reputation into the long-tail authority that wins distinctive searches.</p></div>
+      </div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">Finding 03</div>
+        <h3>The weddings operation is not ranking for "wedding venue Fife"</h3>
+      </div>
+      <div class="finding-body">
+        <div class="blk what"><span class="label">What it is</span><p>Rufflets runs weddings, celebrations and a Garden Suite, yet does not appear among the leading results for "wedding venue Fife." That search is led by Walled Garden, Myres Castle, Balbirnie and dedicated wedding directories. The category page also did not resolve at the expected /tie-the-knot/ address during this audit, a sign of weak internal structure for this revenue line.</p></div>
+        <div class="blk cost"><span class="label">Why it costs you</span><p>A wedding is one of the highest-value bookings a venue takes, and couples begin with a location search, not a brand search. If the venue is not on that first page, the enquiry goes to a competitor or to a paid directory that then charges for the introduction.</p></div>
+        <div class="blk fix"><span class="label">The fix</span><p>Create a strong, stable weddings landing page targeting "wedding venue Fife" and "wedding venue St Andrews," with Event schema, real garden imagery, capacity detail and an FAQ block, then earn links from the Fife wedding directories that already rank.</p></div>
+      </div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head">
+        <div class="finding-num">Finding 04</div>
+        <h3>Aggregators own your brand search, and the commission that comes with it</h3>
+      </div>
+      <div class="finding-body">
+        <div class="blk what"><span class="label">What it is</span><p>A search for "Rufflets St Andrews" returns a first page of Tripadvisor, Expedia, Hotels.com, Booking.com and review portals. A guest who already knows the name still lands on a third party before reaching the hotel's own booking path.</p></div>
+        <div class="blk cost"><span class="label">Why it costs you</span><p>Every booking routed through an aggregator carries commission, often double figures as a percentage. When the platforms outrank you on your own name, you are paying to acquire guests who were already trying to find you directly.</p></div>
+        <div class="blk fix"><span class="label">The fix</span><p>Reclaim the branded SERP: a complete Google Business Profile, sitelinks driven by clean site structure, FAQ and review schema so the hotel's own result is rich enough to win the click, and a direct-booking incentive that the aggregators cannot match.</p></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="roadmap">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="label">The plan</div>
+      <h2>A prioritised 90-day roadmap</h2>
+    </div>
+
+    <div class="step">
+      <div class="n">1</div>
+      <div class="body">
+        <h4>Lay the machine-readable foundation</h4>
+        <p>Deploy LodgingBusiness schema sitewide and rebuild the branded result with a complete Google Business Profile and FAQ schema. This is the highest-leverage, lowest-effort work.</p>
+        <span class="when">Weeks 1 to 3</span>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="n">2</div>
+      <div class="body">
+        <h4>Reclaim the high-intent searches</h4>
+        <p>Build and structure dedicated landing pages for "luxury hotel St Andrews" and "wedding venue Fife," each with matching schema, strong imagery and clear conversion paths.</p>
+        <span class="when">Weeks 3 to 7</span>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="n">3</div>
+      <div class="body">
+        <h4>Turn heritage into authority</h4>
+        <p>Publish the heritage and gardens content hub, dated history, the award record, the gardens story, to win the distinctive long-tail searches no chain can compete for.</p>
+        <span class="when">Weeks 6 to 10</span>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="n">4</div>
+      <div class="body">
+        <h4>Earn citations and links</h4>
+        <p>Secure listings and links from the Fife wedding and travel directories that currently outrank you, so authority compounds rather than leaking to aggregators.</p>
+        <span class="when">Weeks 8 to 12</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="cta">
+  <div class="wrap">
+    <h2>See what the homepage could look like.</h2>
+    <p>I built a concept landing page for Rufflets that puts the heritage, the gardens and the direct-booking path where the search engines and your guests can both find them.</p>
+    <a class="btn" href="https://andrei170.github.io/rufflets-landing/" target="_blank" rel="noopener">View the concept demo</a>
+    <p class="demo-note">A visual concept only, built to show the direction. Not a finished page.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="brand-f">AG CONSULTING</div>
+    <div>Search &amp; AI-Answer Visibility for Independent Hospitality Brands</div>
+    <div class="disclaimer">This audit is an independent assessment prepared for Rufflets St Andrews and is not affiliated with or endorsed by the hotel. All search-result and on-site observations were verified against live sources on the date of preparation. Findings reflect search visibility only and are not a comment on the quality of the property or its service.</div>
+  </div>
+</footer>
+
+</body>
+</html>
